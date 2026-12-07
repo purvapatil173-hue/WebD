@@ -1,0 +1,29 @@
+/*
+h1{
+    color:red;
+}
+
+.heading{
+    color:green;
+}
+
+#main{
+    color:blue;
+}
+
+p{
+    color:purple;
+}
+
+#special{
+    color:orange;
+}*/
+
+.container{
+    color:blue;
+    font-family: Arial;
+}
+
+#second-paragraph{
+    color:red;
+}

@@ -1,0 +1,14 @@
+
+.card {
+    width: 300px;
+    padding: 20px;
+    margin: 50px;
+    background-color: lightblue;
+    box-shadow: 5px 5px 15px gray;
+    border-radius: 10px;
+}
+
+h1 {
+    color: blue;
+    text-shadow: 2px 2px 3px gray;
+}

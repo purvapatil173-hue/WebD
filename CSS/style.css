@@ -1,0 +1,17 @@
+/*here is the css file for the website*/
+h1{
+    color:blue;
+}
+
+#intro{
+    color:green;
+}
+
+#journey{
+    color:red;
+}
+
+button{
+    background-color:yellow;
+    color:black;
+}
