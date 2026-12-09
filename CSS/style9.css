@@ -1,0 +1,30 @@
+header{
+    background-color: rgb(71, 167, 246);
+    padding: 10px;
+    margin-bottom: 20px;
+    height: 100px;
+}
+
+.intro{
+    background-color: rgb(230, 243, 109);
+    padding: 10px;
+    margin-bottom: 20px;
+    height: 100px;
+    background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8YmVhY2glMjBzY2VuZXJ5fGVufDB8fDB8fA%3D%3D&w=1000&q=80");
+}
+
+.features{
+    background-color: gray;
+    padding: 10px;
+    margin-bottom: 20px;
+    height: auto;
+    
+}
+
+footer{
+    background-color: rgb(157, 249, 157);
+    padding: 10px;
+    margin-bottom: 20px;
+    height: 100px;
+    background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8YmVhY2glMjBzY2VuZXJ5fGVufDB8fDB8fA%3D%3D&w=1000&q=80")
+}
